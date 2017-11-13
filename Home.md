@@ -7,3 +7,5 @@
 | `jsx-fragment-syntax-6.18.2` | Branch off tag `v6.18.2` for FB compatibility. It includes some changes over the cherrypicked commit from `jsx-fragment-syntax-squashed`. Doesn't follow current JSX spec. |
 | `jsx-fragment-syntax-6.18.2-2`* | Branch off tag `v6.18.2` re-written from scratch, following current JSX spec. |
 | `add-jsx-fragment-syntax`* | Branch off Babel-master re-written from scratch, following current JSX spec, for open source. |
+| `jsx-fragment-syntax-6.7` | Branch off OS Babel 6.7.7 |
+| `jsx-do-generator-expression-6.18`* | Branch off `jsx-fragment-syntax-6.18.2-2` (facebook's custom branch) for new JSX do generator expressions |
