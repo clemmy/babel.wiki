@@ -9,3 +9,6 @@
 | `add-jsx-fragment-syntax`* | Branch off Babel-master re-written from scratch, following current JSX spec, for open source. |
 | `jsx-fragment-syntax-6.7` | Branch off OS Babel 6.7.7 |
 | `jsx-do-generator-expression-6.18`* | Branch off `jsx-fragment-syntax-6.18.2-2` (facebook's custom branch) for new JSX do generator expressions |
+| `www-master`* | Source of truth for www's Babylon. |
+| `jsx-do-generator-expression-6.18`* | Branches off `www-master`, adding support for generator expressions in JSX .|
+| `general-gexp-6.18`* | Branches off `jsx-do-generator-expression-6.18`, but also adds support for general generator expressions. |
